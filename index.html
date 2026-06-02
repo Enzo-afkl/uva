@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perguntas</title>
+<body>
+ <script>     
+     const MAIORIDADE = 18; 
+        let idadeUsuario = Number(prompt("Atividade 1 - Digite sua idade:"));
+        
+        if (idadeUsuario >= MAIORIDADE) {
+            console.log('Você é maior de idade.');
+        }
+const NOTA = 7; 
+   let AprovaçaoEscolar = Number (prompt('Solicite a nota do aluno'));
+
+   if (AprovaçaoEscolar >= NOTA) {console.log('Você foi aprovado');}
+
+const VELOCIDADE = 80; 
+   let VelocidadePermitida = Number (prompt('Qual e a velocidade permitida km/h'));
+
+   if (VelocidadePermitida >= VELOCIDADE) {console.log('Você foi Multado');}
+
+   const ACIMADEZERO = 0; 
+   let NumeroPositivo = Number (prompt('Digite um Numero Positivo'));
+
+   if (NumeroPositivo >= ACIMADEZERO) {console.log('Número positivo');}
+
+    const PODEVOLTAR = 16; 
+   let NumeroPraVotar = Number (prompt('Qual e a sua Idade?'));
+
+   if (NumeroPraVotar >= PODEVOLTAR) {console.log('Você ja pode votar');}
+
+       const DESCONTO = 100; 
+   let Promoçao = Number (prompt('Solicite um valor de compra'));
+
+   if (Promoçao >= DESCONTO) {console.log('Você ganhou desconto');}
+
+        let tempAtual = Number(prompt("Atividade 7 - Digite a temperatura atual:"));
+        
+        if (tempAtual <= 0) {
+            console.log('muito frio');
+        } else if (tempAtual > 0 && tempAtual <= 10) {
+            console.log('bem frio');
+        } 
+        else if (tempAtual > 10 && tempAtual <= 15) {
+            console.log('ta frio');
+        } 
+        else if (tempAtual > 15 && tempAtual <= 25) {
+            console.log('normal');
+        } 
+        else if (tempAtual > 25 && tempAtual <= 30) {
+            console.log('daora');
+        }
+         else if (tempAtual > 30) {
+            console.log('agora ta quente');
+        }
+
+      const SENHA = 1234; 
+   let SenhaCerta = Number (prompt('Coloque uma senha'));
+
+   if (SenhaCerta === SENHA) {console.log('Acesso liberado');}
+
+         const METAS = 5000; 
+   let MetasDeVendas = Number (prompt('Solicite o valor vendido'));
+
+   if (MetasDeVendas >= METAS) {console.log('Meta alcançada');}
+
+  </script>
+
+
+
+
+</body>
+</html>
